@@ -8,7 +8,9 @@
 
 The versioning system of GNU Windows follows this guide:
 
-![Guide for Admins](./versioning.jpg)
+<p align="center"> 
+<img src="https://github.com/user-attachments/assets/32c2d9e0-265c-45cd-8aa0-cd87bc583d79" />
+</p>
 
 > Note: In the same UCSP versioning family, the later of each "hf" or "exs" is, the newer of that release is.
 
