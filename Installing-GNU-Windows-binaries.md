@@ -33,6 +33,3 @@ From the **Environment Variables**, try adding the `Path` system variable. Note 
 Extensions for GNU Windows can be found on [TheFlightSims Labs](https://github.com/orgs/tfslabs/repositories?q=gnu-windows)
 
 Once you have selected your extension, read the requirements (usually at the end of the `README.md`) and download both the prerequisite package and the extension itself. Extract it directly into the GNU Windows, where the `bin` folder should write into the folder `bin` of GNU Windows, as same for the rest.
-
-
-

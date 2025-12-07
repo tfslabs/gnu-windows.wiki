@@ -6,5 +6,3 @@ GNU Windows is a suite of development kits for Windows, including the tools ment
 
 * [Installing GNU Windows binaries](https://github.com/tfslabs/gnu-windows/wiki/Installing-GNU-Windows-binaries)
 * [Contributing](https://github.com/tfslabs/gnu-windows/wiki/Contributing)
-* [Administration Guide](https://github.com/tfslabs/gnu-windows/wiki/Administration-Guide)
-
